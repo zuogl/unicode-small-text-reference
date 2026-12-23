@@ -1,0 +1,5 @@
+site_name: "Unicode Small Caps, Superscript & Discord Text Reference"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
